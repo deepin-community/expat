@@ -27,6 +27,10 @@ expat (2.8.2-1~deb13u1deepin8) unstable; urgency=medium
     s://github.com/libexpat/libexpat/commit/26f00fc7b173cb89d349adc04f45
     3579e2c48db4,https://github.com/libexpat/libexpat/commit/3d3f3aedea5
     2216b006046333704e1c28524f183
+  * fix(cve): CVE-2026-137951 (medium) - lib: Fix `storeSelfEntityValue`
+    for `XML_GE == 0 && defined(XML_UNICODE)`   Upstream:
+    https://github.com/libexpat/libexpat/commit/caa656b196091ab0aaf9086c
+    445b77e1c545331e
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 03 Nov 2026 16:30:03 +0800
 
