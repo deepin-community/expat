@@ -15,6 +15,9 @@ expat (2.8.2-1~deb13u1deepin10) unstable; urgency=medium
     during entity-based CDATA section   Upstream:
     https://github.com/libexpat/libexpat/commit/c30aaa27adb664881d8bb117
     5c3dcdafa9559265
+  * fix(cve): CVE-2026-137992 (high) - lib: Fix incomplete attribute
+    list duplicate detection   Upstream:
+    https://github.com/libexpat/libexpat/pull/1537
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 22 Dec 2026 21:05:00 +0800
 
