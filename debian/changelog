@@ -18,6 +18,9 @@ expat (2.8.2-1~deb13u1deepin10) unstable; urgency=medium
   * fix(cve): CVE-2026-137992 (high) - lib: Fix incomplete attribute
     list duplicate detection   Upstream:
     https://github.com/libexpat/libexpat/pull/1537
+  * fix(cve): CVE-2026-141595 (high) - lib: avoid per-tag scan over
+    valueless default attribute declarations   Upstream:
+    https://github.com/libexpat/libexpat/pull/1535
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 22 Dec 2026 21:05:00 +0800
 
