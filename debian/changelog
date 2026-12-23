@@ -1,122 +1,59 @@
-expat (2.8.2-1~deb13u1deepin10) unstable; urgency=medium
+expat (2.9.0-1~deb13u1) trixie-security; urgency=high
 
-  * fix(cve): CVE-2026-128241 (unknown) - xmlwf: Plug symlink attacks
-    with `-d <directory>` mode   Upstream:
-    https://github.com/libexpat/libexpat/pull/1502,https://github.com/li
-    bexpat/libexpat/commit/7e52b22b6462c8384d4bae60cc8fdbdaff30237b,http
-    s://github.com/libexpat/libexpat/commit/26f00fc7b173cb89d349adc04f45
-    3579e2c48db4,https://github.com/libexpat/libexpat/commit/3d3f3aedea5
-    2216b006046333704e1c28524f183
-  * fix(cve): CVE-2026-137951 (medium) - lib: Fix `storeSelfEntityValue`
-    for `XML_GE == 0 && defined(XML_UNICODE)`   Upstream:
-    https://github.com/libexpat/libexpat/commit/caa656b196091ab0aaf9086c
-    445b77e1c545331e
-  * fix(cve): CVE-2026-141596 (high) - lib: Fix handling of suspension
-    during entity-based CDATA section   Upstream:
-    https://github.com/libexpat/libexpat/commit/c30aaa27adb664881d8bb117
-    5c3dcdafa9559265
-  * fix(cve): CVE-2026-137992 (high) - lib: Fix incomplete attribute
-    list duplicate detection   Upstream:
-    https://github.com/libexpat/libexpat/pull/1537
-  * fix(cve): CVE-2026-141595 (high) - lib: avoid per-tag scan over
-    valueless default attribute declarations   Upstream:
-    https://github.com/libexpat/libexpat/pull/1535
+  * Non-maintainer upload by the Security Team.
+  * Rebuild for trixie-security
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 22 Dec 2026 21:05:00 +0800
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sun, 11 Oct 2026 15:25:11 +0200
 
-expat (2.8.2-1~deb13u1deepin9) unstable; urgency=medium
+expat (2.9.0-1) unstable; urgency=high
 
-  * fix(cve): CVE-2026-134703 (medium) - lib: Access the right "last two
-    bytes" with UTF-16 decoding   Upstream:
-    https://github.com/libexpat/libexpat/commit/702389c818cb402f2423fa99
-    8fa11907d621959f
-  * fix(cve): CVE-2026-124317 (medium) - lib: Reject overread in
-    `unknown_toUtf8` and `unknown_toUtf16`   Upstream:
-    https://github.com/libexpat/libexpat/commit/3d77567612994172f9d09b46
-    f31bb604e16fb08d
+  * New upstream release:
+    - fixes CVE-2026-77214: validate parameter len against available buffer
+      capacity in XML_ParseBuffer(),
+    - fixes CVE-2026-102633: integer overflow in function expat_realloc()
+      on 32bit platforms.
+  * Update libexpat1 symbols.
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 24 Nov 2026 20:05:54 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Mon, 05 Oct 2026 22:04:46 +0200
 
-expat (2.8.2-1~deb13u1deepin8) unstable; urgency=medium
+expat (2.8.5-2) unstable; urgency=high
 
-  * fix(cve): CVE-2026-115506 (high) - Precompute entity expanded sizes
-    to detect amplification attacks early
-    Upstream:
-    https://github.com/libexpat/libexpat/commit/041b6cd115cde31a28375abc
-    6e96e83ddab400fe,https://github.com/libexpat/libexpat/commit/d89d67e
-    0d7f0917b0a65ec8bb54fc8d66c1049d2,https://github.com/libexpat/libexp
-    at/commit/eb525ded2da77214926e20af9ad8b260e073df5c,https://github.co
-    m/libexpat/libexpat/commit/711a9b2d9fcae0dc622b3d7edb73b0ad3026c942,
-    https://github.com/libexpat/libexpat/commit/5619228015f818d3161f5744
-    6ed5ba7ab6f67154 (CDATA/comment/PI handling in entity scanning)
-  * fix(cve): CVE-2026-118370 (high) - lib: Protect `nPrefixes` and
-    `attIndex` in `storeAtts` from signed integer overflow   Upstream:
-    https://github.com/libexpat/libexpat/pull/1450
-  * fix(cve): CVE-2026-113351 (unknown) - Merge pull request #1431 from
-    libexpat/fix-parser-reset   Upstream:
-    https://github.com/libexpat/libexpat/pull/1431
-  * fix(cve): CVE-2026-117610 (unknown) - lib: Fix initial non-final
-    empty subparser call with a handler   Upstream:
-    https://github.com/libexpat/libexpat/commit/7b0d50e4b1d16fafd5587626
-    0701e04279a7489d
+  * Backport upstream fixes for CVE-2026-102633: replace assert with runtime
+    overflow check in expat_realloc (closes: #1149507).
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 03 Nov 2026 16:30:03 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Wed, 30 Sep 2026 16:38:52 +0200
 
-expat (2.8.2-1~deb13u1deepin7) unstable; urgency=medium
+expat (2.8.5-1) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-93990 (high) - lib: reject UTF-16 high surrogate
-    not followed by a low surrogate   Upstream:
-    https://github.com/libexpat/libexpat/pull/1282.patch
-  * fix(cve): CVE-2026-102633 (unknown) - lib|tests: Replace assert with
-    runtime overflow check in expat_realloc   Upstream:
-    https://github.com/libexpat/libexpat/commit/69edbec09f2cd3e0bd6e0a09
-    3b55ea38af902d7d
+  * New upstream release.
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 22 Sep 2026 22:05:55 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Sun, 27 Sep 2026 08:45:04 +0200
 
-expat (2.8.2-1~deb13u1deepin6) unstable; urgency=medium
+expat (2.8.4-2) unstable; urgency=high
 
-  * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * Backport upstream fixes for CVE-2026-93990: fails to validate low
+    surrogates following high surrogates in UTF-16 input (closes: #1148665).
 
- -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 10:12:52 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Tue, 22 Sep 2026 06:48:48 +0200
 
-expat (2.8.2-1~deb13u1deepin5) unstable; urgency=medium
+expat (2.8.4-1) unstable; urgency=high
 
-  * fix(cve): CVE-2026-76641 - Fix out-of-bounds read from hash table
-    entries created by dtdCopy (regression from the CVE-2026-66046 fix)
+  * New upstream release:
+    - fixes CVE-2026-66046 and CVE-2026-76641: fix quadratic runtime from
+      "attribute isCdata lookups" that allowed denial of service attacks,
+    - fixes CVE-2026-76957: protect custom encoding callbacks from parser
+      re-entry,
+    - fixes CVE-2026-76956: fix inverted getentropy() return handling.
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Sep 2026 18:30:00 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Mon, 31 Aug 2026 18:48:23 +0200
 
-expat (2.8.2-1~deb13u1deepin4) unstable; urgency=medium
+expat (2.8.3-1) unstable; urgency=high
 
-  * fix(cve): CVE-2026-76956
+  * New upstream release:
+    - fixes CVE-2026-72522: out of bounds read and resultant infinite loop
+      (closes: #1144064).
 
- -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Sep 2026 12:15:33 +0800
-
-
-expat (2.8.2-1~deb13u1deepin3) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-66046
-
- -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Sep 2026 12:05:18 +0800
-
-expat (2.8.2-1~deb13u1deepin2) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-76957
-
- -- deepin-ci-robot <packages@deepin.org>  Tue, 01 Sep 2026 08:05:12 +0800
-
-expat (2.8.2-1~deb13u1deepin1) unstable; urgency=medium
-
-  * fix(cve): CVE-2026-72522
-
- -- deepin-ci-robot <packages@deepin.org>  Tue, 11 Aug 2026 22:06:23 +0800
-
-expat (2.8.2-1~deb13u1) trixie-security; urgency=high
-
-  * Upload 2.8.2 to trixie-security.
-
- -- Aron Xu <aron@debian.org>  Sat, 25 Jul 2026 05:04:21 +0800
+ -- Laszlo Boszormenyi (GCS) <gcs@debian.org>  Tue, 11 Aug 2026 06:52:38 +0200
 
 expat (2.8.2-1) unstable; urgency=high
 
